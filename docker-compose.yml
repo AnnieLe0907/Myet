@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: myet_user
+      POSTGRES_PASSWORD: myet_password
+      POSTGRES_DB: myet
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+  web:
+    build: .
+    ports:
+      - "8080:10000"
+    environment:
+      DATABASE_URL: postgres://myet_user:myet_password@db:5432/myet
+    depends_on:
+      - db
+
+volumes:
+  postgres_data:

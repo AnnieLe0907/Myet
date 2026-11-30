@@ -1,0 +1,83 @@
+/* Header and navigation */
+
+.site-header {
+    background-color: #E8D8B8;
+    padding: 16px 5%;
+}
+
+.navbar-container {
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #66543A;
+}
+
+.logo span {
+    color: #667A55;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-nav a {
+    color: #66543A;
+    font-size: 18px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #667A55;
+    font-weight: bold;
+}
+
+.auth-links {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.login-link {
+    background-color: transparent;
+    color: #66543A;
+    padding: 9px 20px;
+    border: 1.5px solid #667A55;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.login-link:hover {
+    background-color: #667A55;
+    color: #FFFFFF;
+}
+
+.signup-link {
+    background-color: transparent;
+    color: #66543A;
+    padding: 9px 20px;
+    border: 1.5px solid #667A55;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 800;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.signup-link:hover {
+    background-color: #313f24;
+    color: #FFFFFF;
+}
