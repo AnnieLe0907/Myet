@@ -1,9 +1,9 @@
 databases:
   - name: myet-db
     plan: free
-    databaseName: myet
+    databaseName: myet_db
     user: myet_user
-    ipAllowList: []          # private network only; the web service connects internally
+    ipAllowList: []
 
 services:
   - type: web
