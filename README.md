@@ -42,7 +42,7 @@ Before running the application, make sure the following tools are installed:
 Clone the project from GitHub:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Myet.git
+git clone https://github.com/AnnieLe0907/Myet.git
 ```
 
 Navigate to the project directory:
