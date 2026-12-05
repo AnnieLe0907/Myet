@@ -139,6 +139,10 @@ Myet/
 5. Log meals and monitor daily calorie and macronutrient intake.
 6. Set nutrition goals and track your progress.
 
+## 9. Known Limitations
+
+- **Password Reset:** The password reset functionality currently lacks email-based identity verification. It is intended for demonstration purposes and should not be used for real user accounts until a secure email verification process is implemented.
+
 ---
 
 **Myet – My Diet, My Kitchen, My Way.**
